@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://qfndaqybixma"]
+
+[node name="RichTextLabel" type="RichTextLabel" unique_id=552333227]
+custom_minimum_size = Vector2(350, 40)
+text = "First"
+fit_content = true
